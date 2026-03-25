@@ -39,11 +39,6 @@ const AdminSettingsPage = () => {
 
   return (
     <div className="min-h-screen bg-background">
-      {/* Header */}
-      <div className="border-b border-border px-6 py-4">
-        <h1 className="text-sm font-medium text-muted-foreground">dev admins</h1>
-      </div>
-
       <div className="p-6">
         {/* Navigation Tabs */}
         <div className="mb-6 flex gap-2">
